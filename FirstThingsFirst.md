@@ -36,3 +36,5 @@ Next, the code says `public static void main( String[] args ) {`.  This phrase m
 
 The next line is `System.out.println( "Hello world!" );`.  In short, when we want to write a message to the console, we start with `System.out.println`.  Then we put the message we want to write inside the parenthesis and in quotation marks.  How would you change that line so the system prints `Hello Eric`?  The semicolon `;` is used to mark the end of one instruction for the language.  In a more complicated program, there would be more instructions followed by more semicolons. But, in this simple example we only need one instruction.
 
+The `}` (called the "closing curly bracket" or "closing curly brace") on line 38 marks the end of the block that starts on line 36.
+
