@@ -26,7 +26,7 @@ The next comment is a short description of why the program was written.
 
 Then we have `public class HelloWorld {` that's all colorful.  The color is GitHub's way of marking code that the programming language will pay attention to.  
 
-Java is an object-oriented language.  This means that (almost) everything is Java is an object.  In source code, we use the word `class` to describe what objects can do. (For now, skip over the word `public`; we'll cover that later.)  The word `HelloWorld` is the name of our fist class.  Note that this is also the name of the source code file. In Java, every source code file must contain a `class` with the same name as the file.
+Java is an object-oriented language.  This means that (almost) everything is Java is an object.  In source code, we use the word `class` to describe what objects can do. (For now, skip over the word `public`; we'll cover that later.)  The phrase `HelloWorld` is the name of our fist class.  Note that this is also the name of the source code file. In Java, every source code file must contain a `class` with the same name as the file.
 
 The `{` is the way Java has to group lines of source code into a block.  Each `{` has a matching `}` symbol.  All the code for our class is in the block that starts on line 27 and ends on line 39.
 
