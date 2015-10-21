@@ -34,7 +34,9 @@ Then there's another comment that goes from line 29 to line 35.  You can read th
 
 Next, the code says `public static void main( String[] args ) {`.  This phrase marks the beginning of a method.  There's that word `public` again.  And, again, we're going to skip it and cover it in a later lesson.  We're also going to skip `static`.  And `void`.  The word `main` has special meaning to Java.  It marks the part of the code that executes when the program starts running.  It labels what we call the entry point of the software.  Not every class you write will have a main method.  We'll cover what's in the parenthesis in another lesson.  Finally, there's another `{` (called the "opening curly bracket" or "opening curly brace").  This marks another block of code; the code that will run when the method `main` is called.
 
-The next line is `System.out.println( "Hello world!" );`.  In short, when we want to write a message to the console, we start with `System.out.println`.  Then we put the message we want to write inside the parenthesis and in quotation marks.  How would you change that line so the system prints `Hello Eric`?  The semicolon `;` is used to mark the end of one instruction for the language.  In a more complicated program, there would be more instructions followed by more semicolons. But, in this simple example we only need one instruction.
+The next line is `System.out.println( "Hello world!" );`.  In short, when we want to write a message to the console, we start with `System.out.println`.  Then we put the message we want to write inside the parenthesis and in quotation marks.  How would you change that line so the system prints `Hello Eric`?
+
+The semicolon `;` is used to mark the end of one instruction for the language.  In a more complicated program, there would be more instructions followed by more semicolons. But, in this simple example we only need one instruction.
 
 The `}` (called the "closing curly bracket" or "closing curly brace") on line 38 marks the end of the block that starts on line 36.
 
