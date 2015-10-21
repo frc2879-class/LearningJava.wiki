@@ -12,7 +12,7 @@ The other files are things that you can ignore, if you want to.  You can look at
 
 The `.classpath` file is created by Eclipse and contains information that helps Eclipse find different libraries of code other people have written.
 
-The `.gitignore` file is used by git to know which file NOT to put into version control.
+The `.gitignore` file is used by git to know which file NOT to put up on GitHub.
 
 The `.project` file is used by Eclipse to store information about our specific project.
 
