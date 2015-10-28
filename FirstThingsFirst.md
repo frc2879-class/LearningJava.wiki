@@ -43,7 +43,7 @@ The `}` (called the "closing curly bracket" or "closing curly brace") on line 38
 ## Can you go over the stuff we added in class again?
 Sure.  Now that we have `System.out.println(...)` to put sentences on the screen (in other words, output), it's time to get words from the user (in other words, input).  There's something similar to `System.out` called `System.in` that we'll use to get the words the user types at the keyboard.
 
-The first thing we need to do is set up a special place in memory to store the letters and words the  user types.  This is done on line 41 with the `byte[] buffer = new byte[255];` instructions.  This sets up enough room to remember 255 characters that the user types.
+The first thing we need to do is set up a special place in memory to store the letters and words the  user types.  This is done on line 41 with the `byte[] buffer = new byte[255];` instructions.  This sets up enough room to remember 255 letters that the user types.
 
 Then, on line 42, we have the program put a message on the screen so the user knows to type something, in this case, their name.
 
@@ -54,3 +54,7 @@ Next, things might get a little confusing.  What we have in `buffer` are all the
 Now, a couple of paragraphs ago I mentioned that `System.in.read(buffer)` will remember *everything* the user types up to and including the enter key.  So, this `new` `String` we just made has a special symbol at the end.  If we were to print the string, we would not be able to see this special symbol the way we can see letters like 'E' and 'r'.  There are several special symbols that we can type but cannot see.  Another is the space key, since we don't see a space symbol, but we see a gap in between words.  These special symbols are call "white space."  Since the enter key is not part of someone's name, I think it should be removed from from the `String`.  We can do that by telling the `String` to `.trim()` itself.  When a `String` `.trim()` itself, it removes any white space from the beginning and from the end of the string.
 
 To review, the line `String name = new String(buffer).trim();` takes the letters in the buffer, pulls them together to make a word (or several words), removes the enter, and remembers that word as `name`.
+
+The last thing the program does is to put another message on the screen.  But what, exactly, is the message?  We have the `String` `"Hello there, "` and the `String` `name` and the `String` `"!"`.  You might be wondering what the `+` is doing in there.  You're probably used to seeing `+` in math class, with expressions like `2 + 3 = 5` where we put two numbers together to make a larger number.  What does plus have to do with `String`?  The people who made the Java language wanted an easy and short way of putting two `String`s together to make a larger `String`.  Since putting `String`s together sounds like putting two numbers together, they decided to use the plus sign.
+
+Let's say I run the program and type my name, Eric, when the computer displays "What's your name?"  The final message will be `Hello there, Eric!`
