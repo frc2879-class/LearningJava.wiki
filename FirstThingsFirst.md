@@ -40,3 +40,11 @@ The semicolon `;` is used to mark the end of one instruction for the language.  
 
 The `}` (called the "closing curly bracket" or "closing curly brace") on line 38 marks the end of the block that starts on line 36.
 
+## Can you go over the stuff we added in class again?
+Sure.  Now that we have `System.out.println(...)` to put sentences on the screen (in other words, output), it's time to get words from the user (in other words, input).  There's something similar to `System.out` called `System.in` that we'll use to get the words the user types at the keyboard.
+
+The first thing we need to do is set up a special place in memory to store the letters and words the  user types.  This is done on line 41 with the `byte[] buffer = new byte[255];` instructions.  This sets up enough room to remember 255 characters that the user types.
+
+Then, on line 42, we have the program put a message on the screen so the user knows to type something, in this case, their name.
+
+Line 43 is where the magic happens.  This tells the program to wait for the user to type on the keyboard and remember everything they type up to and including the enter key.  All that happens from this: `System.in.read(buffer);`
