@@ -55,6 +55,13 @@ Now, a couple of paragraphs ago I mentioned that `System.in.read(buffer)` will r
 
 To review, the line `String name = new String(buffer).trim();` takes the letters in the buffer, pulls them together to make a word (or several words), removes the enter, and remembers that word as `name`.
 
-The last thing the program does is to put another message on the screen.  But what, exactly, is the message?  We have the `String` `"Hello there, "` and the `String` `name` and the `String` `"!"`.  You might be wondering what the `+` is doing in there.  You're probably used to seeing `+` in math class, with expressions like `2 + 3 = 5` where we put two numbers together to make a larger number.  What does plus have to do with `String`?  The people who made the Java language wanted an easy and short way of putting two `String`s together to make a larger `String`.  Since putting `String`s together sounds like putting two numbers together, they decided to use the plus sign.
+The last thing the program does is to put another message on the screen.  But what, exactly, is the message?  We have the `String` `"Hello there, "` and the `String` `name` and the `String` `"!"`.  You might be wondering what the `+` is doing in there.  You're probably used to seeing `+` in math class, with expressions like `2 + 3 = 5` where we put two numbers together to make a larger number.  What does plus have to do with `String`?  The people who made the Java language wanted an easy and short way of putting two `String`s together to make a larger `String`.  Since putting `String`s together sounds like putting two numbers together, they decided to use the plus sign.  It's confusing, yes, especially to someone new to programming.
 
 Let's say I run the program and type my name, Eric, when the computer displays "What's your name?"  The final message will be `Hello there, Eric!`
+
+## Don't Worry Be Happy
+Are you feeling overwhelmed?  Does it seem like too much new information to understand?  Are you unsure of what's next?  Well, I can tell you there's no quiz or exam.  Remember, our goal is to program a robot to go out and compete against other, similar robots.
+
+Java is a big language.  This give us (and the other teams) many options on how to make the robot work.  But, there's so much information to remember.  Don't get discouraged.  Very few people know the entire Java language and all the tools it offers.  I've been working with Java for many years, and I still need to look up details and information about parts of the language.  We don't need to know everything to make good use of the language in programming our robot.  We're going to work through many more exercises and many programs making the robot do fun and interesting things.  You can handle this.  Most people learn best by doing, and we're going to be doing a lot of the doing.
+
+You will learn about programming, Java, and robotics.
