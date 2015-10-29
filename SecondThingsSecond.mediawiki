@@ -13,5 +13,6 @@ In the mean time, you might recognize the file in the source folder as the file 
 * More on Scanner
 ** It uses System.in like we did before
 * booleans
+** true and false
 * While loops
 ** the not operator
