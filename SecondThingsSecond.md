@@ -19,17 +19,17 @@ In Java, there's a way to package code that gets used over and over again into w
 * Sidebar comments
 * More explanation about empty lines to group code, and about how programming is for humans first and computers second
 * Introduce the if test
-** array access 
-** zero-based indexing
-** equality (vs. assignment)
-** logical or operation
-** character constants (vs. strings)
+  * array access 
+  * zero-based indexing
+  * equality (vs. assignment)
+  * logical or operation
+  * character constants (vs. strings)
 
 ## Shall we play a game?
 * How the random number bound parameter works
 * More on Scanner
-** It uses System.in like we did before
+  * It uses System.in like we did before
 * booleans
-** true and false
+  * true and false
 * While loops
-** the not operator
+  * the not operator
