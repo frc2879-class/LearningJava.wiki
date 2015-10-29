@@ -11,3 +11,7 @@ In the mean time, you might recognize the file in the source folder as the file 
 ** character constants (vs. strings)
 * How the random number bound parameter works
 * More on Scanner
+** It uses System.in like we did before
+* booleans
+* While loops
+** the not operator
