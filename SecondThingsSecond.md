@@ -7,8 +7,14 @@ When I made the FirstThingsFirst project, I was using the default settings for E
 ## There's a *HelloWorld.java* file in the *src* folder, just like in *FirstThingsFirst*.  I thought this was new?
 Yes, you might recognize the file in the source folder as the file from the FistThingsFirst folder. But, it's not identical--we're going to be expanding it in this lesson.  In particular, we're going to be adding a game.
 
-## You mean like a first-person shooter?  Minecraft?
-No, not a first person-shooter or Minecraft (but, Minecraft is written in Java, so what you're learning here can help you make mods for it).  We haven't covered enough of the Java language and libraries to be able for those kinds of games yet.  We're going to work on a guessing game in this lesson.
+## You mean like a first-person shooter?  Or *Minecraft*?
+No, not a first person-shooter or Minecraft (but, Minecraft *is* written in Java, so what you're learning here can help you make mods for it).  We haven't covered enough of the Java language and libraries to be ready for those kinds of games yet.  We're going to work on a guessing game in this lesson.
+
+But first, I want to go over the changes I made to the code in HelloWorld.java that is copied from the FirstThingsFirst folder.
+
+## OK.  So, what does that import thingy mean again?
+In Java, there's a way to package code that gets used over and over again into what's called a (code) library.  This package can then be used by other people.  To tell a Java program we want to use code from a library, we use an import statement.  I'll go over what random and scanner are after a couple of more headlines.
+
 
 * Sidebar comments
 * More explanation about empty lines to group code, and about how programming is for humans first and computers second
