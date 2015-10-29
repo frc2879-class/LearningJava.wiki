@@ -15,7 +15,7 @@ But first, I want to go over the changes I made to the code in HelloWorld.java t
 ## OK.  So, what does that import thingy mean again?
 In Java, there's a way to package code that gets used over and over again into what's called a (code) library.  This package can then be used by other people.  To tell a Java program we want to use code from a library, we use an import statement.  I'll go over what random and scanner are after a couple of more headlines.
 
-
+# This wiki page is still a work-in-progress.  My notes are below.
 * Sidebar comments
 * More explanation about empty lines to group code, and about how programming is for humans first and computers second
 * Introduce the if test
