@@ -23,10 +23,10 @@ I'm going to let you in on a secret.  It's only a secret because not enough prog
 
 Once we have some ideas on how we want our robot to work, we need to communicate with each other on the specific steps our robot will take.  We put those steps in the source code.  We put comments in the source code explaining why the robot is performing those specific steps.  So, if one person writes code for the first step, someone else can get the code, know where the first step ends, and start adding code for the next step.
 
-Also, when we get new ides about a step should work, the comments will help us find the location of the code that needs to be changed to get the new step to work.  Writing code is almost always a group activity (except for homework), and comments, along with the source code, is an important way for the members of the group to communicate with each other.
+Also, when we get new ideas about how a step should work, the comments will help us find the location of the code that needs to be changed to get the new step to work.  Writing code is almost always a group activity (except for homework), and comments, along with the source code, is an important way for the members of the group to communicate with each other.
 
 ## OK, I think I get it.  Why do you say blank lines are important in the comments?
-Visually grouping things that work together to accomplish something and distancing them from things that do other things is important for people understand code.  Most programming language ignore blank space (there's a programming language named Python that does look at it) so people can use it to help guide the reader.  
+Visually grouping things that work together to accomplish something and distancing them from things that do other things is important for people understand code.  Most programming languages ignore blank space (there's a programming language named Python that does look at it) so people can use it to help guide the reader.  
 
 If you look at a book, there's usually a gap between one section and the next.  That's a visual clue that there are two sections, rather than one.  Some websites use a blank line to separate one paragraph from another (that's what this particular page does, anyway).
 
