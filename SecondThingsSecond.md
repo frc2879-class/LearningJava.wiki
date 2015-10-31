@@ -18,7 +18,7 @@ In Java, there's a way to package code that gets used over and over again into w
 ## Line 46 looks new and different.  Why are the lines starting there in the gray color the comments are in?
 With Java, there are two ways to add comments to code.  The first was introduced in the `FirstThingsFirst` project. That style uses `/*` to mark the beginning of some comments and `*/` to mark the end of the comments.  The other way to add comments to code is begin the comment with `//`.  This style of comment ends at the end of the current line.  So, line 46, 47, and 48 are all comments.
 
-## But why have two ways to comment code? Really, why comment code at all?
+## So, why comment code at all?
 I'm going to let you in on a secret.  It's only a secret because not enough programmers seem to know.  So, I'm telling you early in your training so you know.  When most people (even programmers) hear "computer programming" they think "Oh, that's making a computer do stuff."  That's only part of what computer programming is about, and a small part of it.  Most of computer programming is about problem solving.  For us, the "problem" is to build and write code for a robot that will succeed in competitions.
 
 Once we have some ideas on how we want our robot to work, we need to communicate with each other on the specific steps our robot will take.  We put those steps in the source code.  We put comments in the source code explaining why the robot is performing those specific steps.  So, if one person writes code for the first step, someone else can get the code, know where the first step ends, and start adding code for the next step.
@@ -30,10 +30,11 @@ Visually grouping things that work together to accomplish something and distanci
 
 If you look at a book, there's usually a gap between one section and the next.  That's a visual clue that there are two sections, rather than one.  Some websites use a blank line to separate one paragraph from another (that's what this particular page does, anyway).
 
-## Hey, you didn't say why having two ways to comment code was important!
-Oh, shoot, you caught that.  I'm tired and forgot about that part.  I'll get answer that tomorrow.  Yoda I like speak when tired I am.
+## On to the new code
+On line 58 there's another `System.out.print` to ask the user if they want to play a game.  The next line then reads what the user types on the keyboard.  Line 60 is a new statement and is kind of complicated, so I'm going to explain it from the inside out.
 
-
+I'm going to start with `buffer[0]`.  If you remember, we first set up `buffer` on 49 by saying `byte[] buffer = new byte[ 255 ];`.  That line sets aside 255   We've used `buffer` again a couple of times without seeing a square bracket `[` but now there's more on line 60.
+ 
 # This wiki page is still a work-in-progress.  My notes are below.
 * Introduce the if test
   * array access 
