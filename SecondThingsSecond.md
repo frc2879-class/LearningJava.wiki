@@ -33,7 +33,7 @@ If you look at a book, there's usually a gap between one section and the next.  
 ## On to the new code
 On line 58 there's another `System.out.print` to ask the user if they want to play a game.  The next line then reads what the user types on the keyboard.  Line 60 is a new statement and is kind of complicated, so I'm going to explain it from the inside out.
 
-I'm going to start with `buffer[0]`.  If you remember, we first set up `buffer` on 49 by saying `byte[] buffer = new byte[ 255 ];`.  That line sets aside 255   We've used `buffer` again a couple of times without seeing a square bracket `[` but now there's more on line 60.
+I'm going to start with `buffer[0]`.  If you remember, we first set up `buffer` on 49 by saying `byte[] buffer = new byte[ 255 ];`.  That line sets aside 255 places in memory to store letters.   We've used `buffer` again a couple of times without seeing a square bracket `[` but now there's more on line 60.
  
 # This wiki page is still a work-in-progress.  My notes are below.
 * Introduce the if test
