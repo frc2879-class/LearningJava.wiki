@@ -31,7 +31,7 @@ Visually grouping things that work together to accomplish something and distanci
 If you look at a book, there's usually a gap between one section and the next.  That's a visual clue that there are two sections, rather than one.  Some websites use a blank line to separate one paragraph from another (that's what this particular page does, anyway).
 
 ## Hey, you didn't say why having two ways to comment code was important!
-Oh, shoot, you caught that.  I'm tired and forgot about that part.  I'll get answer that tomorrow.
+Oh, shoot, you caught that.  I'm tired and forgot about that part.  I'll get answer that tomorrow.  Yoda I like speak when tired I am.
 
 
 # This wiki page is still a work-in-progress.  My notes are below.
