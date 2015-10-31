@@ -26,15 +26,15 @@ Once we have some ideas on how we want our robot to work, we need to communicate
 Also, when we get new ides about a step should work, the comments will help us find the location of the code that needs to be changed to get the new step to work.  Writing code is almost always a group activity (except for homework), and comments, along with the source code, is an important way for the members of the group to communicate with each other.
 
 ## OK, I think I get it.  Why do you say blank lines are important in the comments?
-Visually grouping things that work together to accomplish something and distancing them from things that do other things is important for people understand code.  Most programming language ignore blank space (there's a programming language named Python that does look at it) so people can use it to help guide the reader.  If you look at a book, there's usually a gap between one section and the next.  That a visual clue that there are two sections, rather than one.  Some websites use a blank line to separate one paragraph from another (that's what this particular page does, anyway).
+Visually grouping things that work together to accomplish something and distancing them from things that do other things is important for people understand code.  Most programming language ignore blank space (there's a programming language named Python that does look at it) so people can use it to help guide the reader.  
+
+If you look at a book, there's usually a gap between one section and the next.  That's a visual clue that there are two sections, rather than one.  Some websites use a blank line to separate one paragraph from another (that's what this particular page does, anyway).
 
 ## Hey, you didn't say why having two ways to comment code was important!
 Oh, shoot, you caught that.  I'm tired and forgot about that part.  I'll get answer that tomorrow.
 
 
 # This wiki page is still a work-in-progress.  My notes are below.
-* Sidebar comments
-* More explanation about empty lines to group code, and about how programming is for humans first and computers second
 * Introduce the if test
   * array access 
   * zero-based indexing
